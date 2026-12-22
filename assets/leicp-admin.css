@@ -1,0 +1,42 @@
+/**
+ * LeICP admin settings page styles.
+ */
+
+.leicp-admin-footer {
+	margin-top: 32px;
+	padding-top: 24px;
+	border-top: 1px solid #dcdcde;
+	text-align: center;
+}
+
+.leicp-admin-footer__qr {
+	display: block;
+	margin: 0 auto 12px;
+	max-width: 280px;
+	height: auto;
+	border-radius: 6px;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.leicp-admin-footer__tagline {
+	margin: 0 0 8px;
+	font-size: 14px;
+	font-weight: 500;
+	color: #1d2327;
+}
+
+.leicp-admin-footer__copyright {
+	margin: 0;
+	font-size: 13px;
+	color: #646970;
+}
+
+.leicp-admin-footer__copyright a {
+	color: #2271b1;
+	text-decoration: none;
+}
+
+.leicp-admin-footer__copyright a:hover,
+.leicp-admin-footer__copyright a:focus {
+	text-decoration: underline;
+}

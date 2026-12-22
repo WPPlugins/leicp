@@ -1,0 +1,36 @@
+/**
+ * LeICP front overlay styles.
+ */
+
+body.leicp-overlay-active {
+	margin: 0;
+	overflow: hidden !important;
+}
+
+.leicp-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	box-sizing: border-box;
+	background-color: #ffffff;
+	z-index: 999999;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	padding: 1.5rem;
+}
+
+.leicp-notice-title {
+	font-size: 24px;
+	margin: 0 0 20px;
+}
+
+.leicp-notice-content {
+	font-size: 16px;
+	line-height: 1.6;
+	max-width: 600px;
+}
